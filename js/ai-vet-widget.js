@@ -18,7 +18,7 @@
   var GREETING =
     "Hi! I'm the AI Vet for Emily's Pet Heaven\nAsk me anything about your dog or cat — or our services, prices and timings. You can write in English, हिंदी or বাংলা.\n\n(I'm an AI, not a real vet — this is general advice only.)";
   var SUGGESTIONS = [
-    "Dog boarding price?",
+    "Cat boarding price?",
     "My dog is vomiting",
     "Grooming charges",
     "কুকুরের ভ্যাকসিন কখন?",
