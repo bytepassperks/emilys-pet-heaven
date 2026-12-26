@@ -143,3 +143,18 @@ a.service-card-link{min-height:44px;display:inline-flex;align-items:center}
 #cookie-consent button{padding:8px 14px!important;white-space:nowrap!important;min-height:40px!important}
 @media (max-width:480px){.sparkle{display:none!important}}
 nav[aria-label="Breadcrumb"] a,.footer-column ul li a{min-width:44px;display:inline-block}
+
+/* QA round 5 */
+#aivet-launcher{font-size:0!important;gap:0!important;padding:0!important;width:54px!important;height:54px!important;justify-content:center!important}
+#aivet-launcher .aivet-ic{display:flex!important;width:100%!important;height:100%!important;align-items:center!important;justify-content:center!important;font-size:24px!important}
+#cookie-consent{flex-wrap:wrap!important;gap:8px!important;align-items:center!important}
+#cookie-consent button{flex:0 0 auto!important;min-width:88px!important;min-height:44px!important;padding:10px 16px!important}
+.menu-toggle{width:44px!important;height:44px!important}
+.nav-menu a{padding:12px 6px!important}
+.skip-nav,.skip-link{min-height:44px;display:inline-flex;align-items:center}
+@media (max-width:420px){
+  .pricing-table td,.pricing-table th{word-break:normal!important;overflow-wrap:normal!important;font-size:13px!important}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
