@@ -134,3 +134,12 @@ a.service-card-link{min-height:44px;display:inline-flex;align-items:center}
 @media (max-width:420px){
   .pricing-table td,.pricing-table th{padding:6px 4px!important;word-break:break-word}
 }
+
+/* QA round 4 */
+#aivet-launcher{width:52px!important;height:52px!important;padding:0!important;border-radius:50%!important;justify-content:center!important;overflow:hidden}
+#aivet-launcher span{display:none!important}
+@media (max-width:767px){#aivet-launcher{display:none!important}}
+#cookie-consent{font-size:12px!important;padding:8px 12px!important}
+#cookie-consent button{padding:8px 14px!important;white-space:nowrap!important;min-height:40px!important}
+@media (max-width:480px){.sparkle{display:none!important}}
+nav[aria-label="Breadcrumb"] a,.footer-column ul li a{min-width:44px;display:inline-block}
