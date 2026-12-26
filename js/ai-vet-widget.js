@@ -10,9 +10,9 @@
 
   var ENDPOINT = "https://emilys-ai-vet.emilys-pet-heaven.workers.dev/chat";
 
-  var PAW_SVG = "<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><ellipse cx="6" cy="10" rx="2" ry="2.6"/><ellipse cx="10.5" cy="6.5" rx="2" ry="2.6"/><ellipse cx="15" cy="6.5" rx="2" ry="2.6"/><ellipse cx="19" cy="10" rx="2" ry="2.6"/><path d="M12.5 11c-3 0-5.5 2.2-5.5 4.6 0 1.6 1.2 2.4 2.7 2.4 1 0 1.8-.4 2.8-.4s1.8.4 2.8.4c1.5 0 2.7-.8 2.7-2.4C18 13.2 15.5 11 12.5 11z"/></svg>";
-  var WARN_SVG = "<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M12 3 2.5 20h19L12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.1"/></svg>";
-  var ARROW_SVG = "<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>";
+  var PAW_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><ellipse cx="6" cy="10" rx="2" ry="2.6"/><ellipse cx="10.5" cy="6.5" rx="2" ry="2.6"/><ellipse cx="15" cy="6.5" rx="2" ry="2.6"/><ellipse cx="19" cy="10" rx="2" ry="2.6"/><path d="M12.5 11c-3 0-5.5 2.2-5.5 4.6 0 1.6 1.2 2.4 2.7 2.4 1 0 1.8-.4 2.8-.4s1.8.4 2.8.4c1.5 0 2.7-.8 2.7-2.4C18 13.2 15.5 11 12.5 11z"/></svg>';
+  var WARN_SVG = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M12 3 2.5 20h19L12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.1"/></svg>';
+  var ARROW_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var DISCLAIMER =
     "AI assistant, not a real vet. General advice only; for anything serious, please see a vet.";
   var GREETING =

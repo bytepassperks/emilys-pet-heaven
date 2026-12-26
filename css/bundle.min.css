@@ -92,3 +92,20 @@ body:has(#cookie-consent[style*="display: flex"]) .floating-contact,body:has(#co
 
 #cookie-consent{align-items:center}
 #cookie-consent button{align-self:center;height:auto}
+
+/* === QA fixes 2026-12-13 === */
+.header .container{gap:24px}
+.nav{min-width:0}
+.nav .btn{flex-shrink:0;white-space:nowrap}
+.menu-toggle{width:44px;height:44px;align-items:center;justify-content:center}
+.footer-column ul li a,.footer-links a,.footer-bottom a{display:inline-block;padding:10px 0;min-height:44px;box-sizing:border-box}
+.footer-social a{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center}
+.breadcrumb a,nav[aria-label="Breadcrumb"] a{display:inline-block;padding:8px 0;min-height:44px}
+@media (max-width:991px){
+  .floating-btn-booking,.floating-btn-emergency{display:none!important}
+}
+@media (max-width:600px){
+  .pricing-table{font-size:13px}
+  .pricing-table th,.pricing-table td{padding:8px 6px}
+  #cookie-consent{left:12px!important;right:auto!important;bottom:12px!important;max-width:340px;border-radius:12px;text-align:left!important}
+}
