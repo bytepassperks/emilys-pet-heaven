@@ -1,5 +1,5 @@
 // Emily's Pet Heaven Service Worker
-const CACHE_NAME = 'eph-v20';
+const CACHE_NAME = 'eph-v21';
 const OFFLINE_URL = '/404.html';
 const PRECACHE_URLS = [
   '/',
@@ -58,19 +58,16 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // Static assets: serve the cached copy and refresh it in the background.
+  // Static assets: network first so a deploy is visible immediately, cache as fallback.
   event.respondWith(
-    caches.match(request).then(cached => {
-      const network = fetch(request, { cache: 'no-cache' })
-        .then(response => {
-          if (response && response.status === 200) {
-            const copy = response.clone();
-            caches.open(CACHE_NAME).then(cache => cache.put(request, copy)).catch(() => {});
-          }
-          return response;
-        })
-        .catch(() => cached);
-      return cached || network;
-    })
+    fetch(request, { cache: 'no-cache' })
+      .then(response => {
+        if (response && response.status === 200) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then(cache => cache.put(request, copy)).catch(() => {});
+        }
+        return response;
+      })
+      .catch(() => caches.match(request))
   );
 });

@@ -119,3 +119,18 @@ body:has(#cookie-consent[style*="display: flex"]) .floating-contact,body:has(#co
 @media (max-width:600px){
   .pricing-table th,.pricing-table td{font-size:14px!important}
 }
+
+/* QA round 3 */
+.footer-logo-img{background:transparent!important;padding:0!important;border-radius:0!important}
+#aivet-launcher{left:16px!important;right:auto!important;bottom:96px!important}
+a.service-card-link{min-height:44px;display:inline-flex;align-items:center}
+@media (max-width:991px){
+  .floating-btn-phone{display:none!important}
+}
+@media (max-width:768px){
+  .gtranslate_wrapper{display:none!important}
+  #aivet-launcher{bottom:88px!important}
+}
+@media (max-width:420px){
+  .pricing-table td,.pricing-table th{padding:6px 4px!important;word-break:break-word}
+}
