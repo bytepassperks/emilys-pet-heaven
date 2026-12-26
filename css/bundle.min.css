@@ -163,4 +163,4 @@ nav[aria-label="Breadcrumb"] a,.footer-column ul li a{min-width:44px;display:inl
 .btn-whatsapp{background:#25D366!important;color:#06331a!important;border-color:#25D366!important}
 .btn-whatsapp:hover{background:#1ebe5b!important}
 .btn-wa{color:#06331a!important}
-.pab-btn-ghost{color:var(--color-primary)!important;border-color:var(--color-primary)!important;background:transparent!important}
+.pab-btn-ghost{color:#fff!important;border-color:rgba(255,255,255,.55)!important;background:rgba(255,255,255,.12)!important}
